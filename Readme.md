@@ -29,8 +29,9 @@ If this is set up, the website automatically loads the Spreadsheet's data and re
 ### 🏷️ Allowed "Type" Names
 When filling out the **Type** column in your spreadsheet, you must use one of these exact words so the website knows where to put it:
 - `flashcard`: Placed at the very top of the website as the glowing **Important News** banner. *(Best practice: Only keep one of these active at a time!)*
+- `quote`: Placed just below the flashcard as a dynamic scrolling text banner. *(Best practice: Only keep one of these active at a time!)*
 - `updates`: Placed inside the middle **Updates Section** as a collapsible dropdown accordion. *(You can add as many of these as you want, they will stack automatically!)*
-- `performance`: Placed inside the **Performance Section**. *(Requires specific metric columns. See Example 3 below!)*
+- `performance`: Placed inside the **Performance Section**. *(Requires specific metric columns. See Example 4 below!)*
 
 ### 📝 Step 1.5: Examples of How to Fill the Sheet
 To make your updates appear on the website, simply add rows under your headers using these exact formats. The sheet auto-syncs with the website!
@@ -41,13 +42,19 @@ The Flashcard sits at the very top of the page. You only ever need **one** Flash
 | :--- | :--- | :--- | :--- |
 | `flashcard` | Urgent Hotline Update | All agents MUST review the new NCRM guidelines immediately. | *(Leave blank)* |
 
-**Example 2: Adding an 'Updates' Accordion**
+**Example 2: Updating the 'Quote of the Day'**
+The Quote of the Day sits below the flashcard as a scrolling text banner. You only need **one** active at a time. If you leave the Title blank, it defaults to "Quote of the Day".
+| Type | Title | Content | Date |
+| :--- | :--- | :--- | :--- |
+| `quote` | *(Leave blank)* | "The only way to do great work is to love what you do." | *(Leave blank)* |
+
+**Example 3: Adding an 'Updates' Accordion**
 The Updates section holds multiple dropdowns. Every row you add with the `Type` set to `updates` will instantly generate a new accordion on the website.
 | Type | Title | Content | Date |
 | :--- | :--- | :--- | :--- |
 | `updates` | Account Hacked Protocol | If an account is hacked, do not make changes right away. | 25-03-2026 |
 
-**Example 3: Updating the Performance Dashboard**
+**Example 4: Updating the Performance Dashboard**
 To update the data tables for Hyderabad or Bangalore, you need to add these exact headers anywhere in your Row 1: `Row Type`, `NPS`, `Solution Rate`, `RCR`, `Transfer Rate`, `CanX NCRM`, `CanX Siebel`, `Upsell`.
 Then, fill in the metrics for **Actuals** in one row, and **Targets** in another row. Both rows must have the exact same *Title* (the city).
 
